@@ -24,6 +24,7 @@ public class HelloController {
 
     @FXML
     void onBTNvilpocti(ActionEvent event) {
+        lblVnitrniOdpor.setText("zatím nic \r\n ale Ohmov zakon zni U=I*R");
 
     }
 
